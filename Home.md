@@ -1,1 +1,1 @@
-Welcome to the nocc wiki!
+Welcome to the NoCC wiki!
